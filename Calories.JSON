@@ -1,0 +1,1069 @@
+[
+  {
+    "name": "Apple, raw, with skin",
+    "kcal_per_gram": 0.52,
+    "default_serving": {
+      "unit": "count",
+      "amount": 1,
+      "grams": 182,
+      "label": "1 medium whole fruit (~182g)"
+    },
+    "aliases": ["apple", "apples", "Apples"]
+  },
+  {
+    "name": "Banana, raw",
+    "kcal_per_gram": 0.89,
+    "default_serving": {
+      "unit": "count",
+      "amount": 1,
+      "grams": 118,
+      "label": "1 medium banana, peeled (~118g)"
+    },
+    "aliases": ["banana", "bananas", "Banana"]
+  },
+  {
+    "name": "Orange, raw",
+    "kcal_per_gram": 0.47,
+    "default_serving": {
+      "unit": "count",
+      "amount": 1,
+      "grams": 131,
+      "label": "1 medium whole orange (~131g)"
+    },
+    "aliases": ["orange", "oranges", "Orange"]
+  },
+  {
+    "name": "Grapes, raw",
+    "kcal_per_gram": 0.69,
+    "default_serving": {
+      "unit": "cup",
+      "amount": 1,
+      "grams": 151,
+      "label": "1 cup (~151g)"
+    },
+    "aliases": ["grapes", "Grapes"]
+  },
+  {
+    "name": "Strawberries, raw",
+    "kcal_per_gram": 0.32,
+    "default_serving": {
+      "unit": "cup",
+      "amount": 1,
+      "grams": 152,
+      "label": "1 cup halves (~152g)"
+    },
+    "aliases": ["strawberries", "strawberry", "Strawberries"]
+  },
+  {
+    "name": "Blueberries, raw",
+    "kcal_per_gram": 0.57,
+    "default_serving": {
+      "unit": "cup",
+      "amount": 1,
+      "grams": 148,
+      "label": "1 cup (~148g)"
+    },
+    "aliases": ["blueberries", "blueberry", "Blueberries"]
+  },
+  {
+    "name": "Raspberries, raw",
+    "kcal_per_gram": 0.52,
+    "default_serving": {
+      "unit": "cup",
+      "amount": 1,
+      "grams": 123,
+      "label": "1 cup (~123g)"
+    },
+    "aliases": ["raspberries", "raspberry", "Raspberries"]
+  },
+  {
+    "name": "Blackberries, raw",
+    "kcal_per_gram": 0.43,
+    "default_serving": {
+      "unit": "cup",
+      "amount": 1,
+      "grams": 144,
+      "label": "1 cup (~144g)"
+    },
+    "aliases": ["blackberries", "blackberry", "Blackberries"]
+  },
+  {
+    "name": "Cherries, raw, sweet",
+    "kcal_per_gram": 0.63,
+    "default_serving": {
+      "unit": "cup",
+      "amount": 1,
+      "grams": 138,
+      "label": "1 cup with pits (~138g)"
+    },
+    "aliases": ["cherries", "cherry", "Cherries"]
+  },
+  {
+    "name": "Peach, raw",
+    "kcal_per_gram": 0.39,
+    "default_serving": {
+      "unit": "count",
+      "amount": 1,
+      "grams": 150,
+      "label": "1 medium peach (~150g)"
+    },
+    "aliases": ["peach", "peaches", "Peach"]
+  },
+  {
+    "name": "Nectarine, raw",
+    "kcal_per_gram": 0.44,
+    "default_serving": {
+      "unit": "count",
+      "amount": 1,
+      "grams": 142,
+      "label": "1 medium nectarine (~142g)"
+    },
+    "aliases": ["nectarine", "nectarines", "Nectarine"]
+  },
+  {
+    "name": "Plum, raw",
+    "kcal_per_gram": 0.46,
+    "default_serving": {
+      "unit": "count",
+      "amount": 1,
+      "grams": 66,
+      "label": "1 medium plum (~66g)"
+    },
+    "aliases": ["plum", "plums", "Plum"]
+  },
+  {
+    "name": "Apricot, raw",
+    "kcal_per_gram": 0.48,
+    "default_serving": {
+      "unit": "count",
+      "amount": 1,
+      "grams": 35,
+      "label": "1 medium apricot (~35g)"
+    },
+    "aliases": ["apricot", "apricots", "Apricot"]
+  },
+  {
+    "name": "Pear, raw",
+    "kcal_per_gram": 0.57,
+    "default_serving": {
+      "unit": "count",
+      "amount": 1,
+      "grams": 178,
+      "label": "1 medium pear (~178g)"
+    },
+    "aliases": ["pear", "pears", "Pear"]
+  },
+  {
+    "name": "Pineapple, raw",
+    "kcal_per_gram": 0.50,
+    "default_serving": {
+      "unit": "cup",
+      "amount": 1,
+      "grams": 165,
+      "label": "1 cup chunks (~165g)"
+    },
+    "aliases": ["pineapple", "Pineapple"]
+  },
+  {
+    "name": "Mango, raw",
+    "kcal_per_gram": 0.60,
+    "default_serving": {
+      "unit": "cup",
+      "amount": 1,
+      "grams": 165,
+      "label": "1 cup pieces (~165g)"
+    },
+    "aliases": ["mango", "mangoes", "Mango"]
+  },
+  {
+    "name": "Papaya, raw",
+    "kcal_per_gram": 0.43,
+    "default_serving": {
+      "unit": "cup",
+      "amount": 1,
+      "grams": 140,
+      "label": "1 cup cubes (~140g)"
+    },
+    "aliases": ["papaya", "Papaya"]
+  },
+  {
+    "name": "Watermelon, raw",
+    "kcal_per_gram": 0.30,
+    "default_serving": {
+      "unit": "cup",
+      "amount": 1,
+      "grams": 152,
+      "label": "1 cup diced (~152g)"
+    },
+    "aliases": ["watermelon", "Watermelon"]
+  },
+  {
+    "name": "Cantaloupe, raw",
+    "kcal_per_gram": 0.34,
+    "default_serving": {
+      "unit": "cup",
+      "amount": 1,
+      "grams": 160,
+      "label": "1 cup diced (~160g)"
+    },
+    "aliases": ["cantaloupe", "Cantaloupe"]
+  },
+  {
+    "name": "Honeydew, raw",
+    "kcal_per_gram": 0.36,
+    "default_serving": {
+      "unit": "cup",
+      "amount": 1,
+      "grams": 170,
+      "label": "1 cup diced (~170g)"
+    },
+    "aliases": ["honeydew", "Honeydew"]
+  },
+  {
+    "name": "Kiwi, raw",
+    "kcal_per_gram": 0.61,
+    "default_serving": {
+      "unit": "count",
+      "amount": 1,
+      "grams": 69,
+      "label": "1 medium kiwi (~69g)"
+    },
+    "aliases": ["kiwi", "kiwifruit", "Kiwi"]
+  },
+  {
+    "name": "Pomegranate, raw",
+    "kcal_per_gram": 0.83,
+    "default_serving": {
+      "unit": "cup",
+      "amount": 1,
+      "grams": 174,
+      "label": "1 cup arils (~174g)"
+    },
+    "aliases": ["pomegranate", "Pomegranate"]
+  },
+  {
+    "name": "Lemon, raw",
+    "kcal_per_gram": 0.29,
+    "default_serving": {
+      "unit": "count",
+      "amount": 1,
+      "grams": 58,
+      "label": "1 medium lemon (~58g)"
+    },
+    "aliases": ["lemon", "lemons", "Lemon"]
+  },
+  {
+    "name": "Lime, raw",
+    "kcal_per_gram": 0.30,
+    "default_serving": {
+      "unit": "count",
+      "amount": 1,
+      "grams": 67,
+      "label": "1 medium lime (~67g)"
+    },
+    "aliases": ["lime", "limes", "Lime"]
+  },
+  {
+    "name": "Grapefruit, raw",
+    "kcal_per_gram": 0.42,
+    "default_serving": {
+      "unit": "count",
+      "amount": 1,
+      "grams": 230,
+      "label": "1 medium grapefruit (~230g)"
+    },
+    "aliases": ["grapefruit", "Grapefruit"]
+  },
+  {
+    "name": "Avocado, raw",
+    "kcal_per_gram": 1.60,
+    "default_serving": {
+      "unit": "count",
+      "amount": 1,
+      "grams": 150,
+      "label": "1 medium avocado, flesh only (~150g)"
+    },
+    "aliases": ["avocado", "avocados", "Avocado"]
+  },
+  {
+    "name": "Coconut, raw meat",
+    "kcal_per_gram": 3.54,
+    "default_serving": {
+      "unit": "cup",
+      "amount": 1,
+      "grams": 80,
+      "label": "1 cup shredded (~80g)"
+    },
+    "aliases": ["coconut", "Coconut"]
+  },
+  {
+    "name": "Fig, raw",
+    "kcal_per_gram": 0.74,
+    "default_serving": {
+      "unit": "count",
+      "amount": 1,
+      "grams": 50,
+      "label": "1 medium fig (~50g)"
+    },
+    "aliases": ["fig", "figs", "Fig"]
+  },
+  {
+    "name": "Date, dried",
+    "kcal_per_gram": 2.77,
+    "default_serving": {
+      "unit": "count",
+      "amount": 1,
+      "grams": 24,
+      "label": "1 date, pitted (~24g)"
+    },
+    "aliases": ["date", "dates", "Date"]
+  },
+  {
+    "name": "Guava, raw",
+    "kcal_per_gram": 0.68,
+    "default_serving": {
+      "unit": "count",
+      "amount": 1,
+      "grams": 55,
+      "label": "1 medium guava (~55g)"
+    },
+    "aliases": ["guava", "Guava"]
+  },
+  {
+    "name": "Lychee, raw",
+    "kcal_per_gram": 0.66,
+    "default_serving": {
+      "unit": "cup",
+      "amount": 1,
+      "grams": 190,
+      "label": "1 cup (~190g)"
+    },
+    "aliases": ["lychee", "litchi", "Lychee"]
+  },
+  {
+    "name": "Passion fruit, raw",
+    "kcal_per_gram": 0.97,
+    "default_serving": {
+      "unit": "count",
+      "amount": 1,
+      "grams": 18,
+      "label": "1 fruit (~18g)"
+    },
+    "aliases": ["passion fruit", "Passion fruit"]
+  },
+  {
+    "name": "Dragon fruit, raw",
+    "kcal_per_gram": 0.60,
+    "default_serving": {
+      "unit": "count",
+      "amount": 1,
+      "grams": 200,
+      "label": "1 medium fruit (~200g)"
+    },
+    "aliases": ["dragon fruit", "pitaya", "Dragon fruit"]
+  },
+  {
+    "name": "Jackfruit, raw",
+    "kcal_per_gram": 0.95,
+    "default_serving": {
+      "unit": "cup",
+      "amount": 1,
+      "grams": 165,
+      "label": "1 cup sliced (~165g)"
+    },
+    "aliases": ["jackfruit", "Jackfruit"]
+  },
+  {
+    "name": "Starfruit, raw",
+    "kcal_per_gram": 0.31,
+    "default_serving": {
+      "unit": "count",
+      "amount": 1,
+      "grams": 91,
+      "label": "1 medium starfruit (~91g)"
+    },
+    "aliases": ["starfruit", "carambola", "Starfruit"]
+  },
+  {
+    "name": "Persimmon, raw",
+    "kcal_per_gram": 0.70,
+    "default_serving": {
+      "unit": "count",
+      "amount": 1,
+      "grams": 168,
+      "label": "1 medium persimmon (~168g)"
+    },
+    "aliases": ["persimmon", "Persimmon"]
+  },
+  {
+    "name": "Cranberries, raw",
+    "kcal_per_gram": 0.46,
+    "default_serving": {
+      "unit": "cup",
+      "amount": 1,
+      "grams": 100,
+      "label": "1 cup (~100g)"
+    },
+    "aliases": ["cranberries", "Cranberries"]
+  },
+  {
+    "name": "Tangerine, raw",
+    "kcal_per_gram": 0.53,
+    "default_serving": {
+      "unit": "count",
+      "amount": 1,
+      "grams": 88,
+      "label": "1 medium tangerine (~88g)"
+    },
+    "aliases": ["tangerine", "tangerines", "Tangerine"]
+  },
+  {
+    "name": "Mandarin, raw",
+    "kcal_per_gram": 0.53,
+    "default_serving": {
+      "unit": "count",
+      "amount": 1,
+      "grams": 88,
+      "label": "1 medium mandarin (~88g)"
+    },
+    "aliases": ["mandarin", "mandarins", "Mandarin"]
+  },
+  {
+    "name": "Clementine, raw",
+    "kcal_per_gram": 0.47,
+    "default_serving": {
+      "unit": "count",
+      "amount": 1,
+      "grams": 74,
+      "label": "1 medium clementine (~74g)"
+    },
+    "aliases": ["clementine", "clementines", "Clementine"]
+  },
+  {
+    "name": "Plantain, raw",
+    "kcal_per_gram": 1.22,
+    "default_serving": {
+      "unit": "count",
+      "amount": 1,
+      "grams": 179,
+      "label": "1 medium plantain (~179g)"
+    },
+    "aliases": ["plantain", "plantains", "Plantain"]
+  },
+  {
+    "name": "Prunes, dried",
+    "kcal_per_gram": 2.40,
+    "default_serving": {
+      "unit": "count",
+      "amount": 5,
+      "grams": 42,
+      "label": "5 prunes (~42g)"
+    },
+    "aliases": ["prunes", "Prunes"]
+  },
+  {
+    "name": "Raisins, seedless",
+    "kcal_per_gram": 2.99,
+    "default_serving": {
+      "unit": "cup",
+      "amount": 0.25,
+      "grams": 36,
+      "label": "1/4 cup (~36g)"
+    },
+    "aliases": ["raisins", "Raisins"]
+  },
+  {
+    "name": "Currants, dried",
+    "kcal_per_gram": 2.83,
+    "default_serving": {
+      "unit": "cup",
+      "amount": 0.25,
+      "grams": 36,
+      "label": "1/4 cup (~36g)"
+    },
+    "aliases": ["currants", "Currants"]
+  },
+  {
+    "name": "Mulberries, raw",
+    "kcal_per_gram": 0.43,
+    "default_serving": {
+      "unit": "cup",
+      "amount": 1,
+      "grams": 140,
+      "label": "1 cup (~140g)"
+    },
+    "aliases": ["mulberries", "Mulberries"]
+  },
+  {
+    "name": "Boysenberries, raw",
+    "kcal_per_gram": 0.50,
+    "default_serving": {
+      "unit": "cup",
+      "amount": 1,
+      "grams": 144,
+      "label": "1 cup (~144g)"
+    },
+    "aliases": ["boysenberries", "Boysenberries"]
+  },
+  {
+    "name": "Gooseberries, raw",
+    "kcal_per_gram": 0.44,
+    "default_serving": {
+      "unit": "cup",
+      "amount": 1,
+      "grams": 150,
+      "label": "1 cup (~150g)"
+    },
+    "aliases": ["gooseberries", "Gooseberries"]
+  },
+  {
+    "name": "Elderberries, raw",
+    "kcal_per_gram": 0.73,
+    "default_serving": {
+      "unit": "cup",
+      "amount": 1,
+      "grams": 145,
+      "label": "1 cup (~145g)"
+    },
+    "aliases": ["elderberries", "Elderberries"]
+  },
+  {
+    "name": "Soursop, raw",
+    "kcal_per_gram": 0.66,
+    "default_serving": {
+      "unit": "cup",
+      "amount": 1,
+      "grams": 225,
+      "label": "1 cup pulp (~225g)"
+    },
+    "aliases": ["soursop", "Soursop"]
+  },
+  {
+    "name": "Kumquat, raw",
+    "kcal_per_gram": 0.71,
+    "default_serving": {
+      "unit": "count",
+      "amount": 5,
+      "grams": 100,
+      "label": "5 kumquats (~100g)"
+    },
+    "aliases": ["kumquat", "kumquats", "Kumquat"]
+  },
+  {
+    "name": "Tomato, raw",
+    "kcal_per_gram": 0.18,
+    "default_serving": {
+      "unit": "count",
+      "amount": 1,
+      "grams": 123,
+      "label": "1 medium whole tomato (~123g)"
+    },
+    "aliases": ["tomato", "tomatoes", "cherry tomato", "roma tomato", "Tomato"]
+  },
+  {
+    "name": "Cucumber, raw",
+    "kcal_per_gram": 0.15,
+    "default_serving": {
+      "unit": "count",
+      "amount": 1,
+      "grams": 301,
+      "label": "1 large cucumber (~301g)"
+    },
+    "aliases": ["cucumber", "Cucumber"]
+  },
+  {
+    "name": "Zucchini, raw",
+    "kcal_per_gram": 0.17,
+    "default_serving": {
+      "unit": "count",
+      "amount": 1,
+      "grams": 196,
+      "label": "1 medium zucchini (~196g)"
+    },
+    "aliases": ["zucchini", "Zucchini"]
+  },
+  {
+    "name": "Yellow squash, raw",
+    "kcal_per_gram": 0.16,
+    "default_serving": {
+      "unit": "cup",
+      "amount": 1,
+      "grams": 130,
+      "label": "1 cup sliced (~130g)"
+    },
+    "aliases": ["yellow squash", "Yellow squash"]
+  },
+  {
+    "name": "Eggplant, raw",
+    "kcal_per_gram": 0.25,
+    "default_serving": {
+      "unit": "count",
+      "amount": 1,
+      "grams": 458,
+      "label": "1 unpeeled eggplant (~458g)"
+    },
+    "aliases": ["eggplant", "aubergine", "Eggplant"]
+  },
+  {
+    "name": "Bell pepper, raw",
+    "kcal_per_gram": 0.20,
+    "default_serving": {
+      "unit": "count",
+      "amount": 1,
+      "grams": 119,
+      "label": "1 medium bell pepper (~119g)"
+    },
+    "aliases": ["bell pepper", "capsicum", "Bell pepper"]
+  },
+  {
+    "name": "Jalapeno, raw",
+    "kcal_per_gram": 0.29,
+    "default_serving": {
+      "unit": "count",
+      "amount": 1,
+      "grams": 14,
+      "label": "1 pepper (~14g)"
+    },
+    "aliases": ["jalapeno", "jalapenos", "Jalapeno"]
+  },
+  {
+    "name": "Serrano pepper, raw",
+    "kcal_per_gram": 0.32,
+    "default_serving": {
+      "unit": "count",
+      "amount": 1,
+      "grams": 6,
+      "label": "1 pepper (~6g)"
+    },
+    "aliases": ["serrano pepper", "Serrano pepper"]
+  },
+  {
+    "name": "Habanero, raw",
+    "kcal_per_gram": 0.30,
+    "default_serving": {
+      "unit": "count",
+      "amount": 1,
+      "grams": 9,
+      "label": "1 pepper (~9g)"
+    },
+    "aliases": ["habanero", "Habanero"]
+  },
+  {
+    "name": "Poblano, raw",
+    "kcal_per_gram": 0.20,
+    "default_serving": {
+      "unit": "count",
+      "amount": 1,
+      "grams": 17,
+      "label": "1 pepper (~17g)"
+    },
+    "aliases": ["poblano", "Poblano"]
+  },
+  {
+    "name": "Anaheim pepper, raw",
+    "kcal_per_gram": 0.21,
+    "default_serving": {
+      "unit": "count",
+      "amount": 1,
+      "grams": 60,
+      "label": "1 pepper (~60g)"
+    },
+    "aliases": ["anaheim pepper", "Anaheim pepper"]
+  },
+  {
+    "name": "Chili pepper, raw",
+    "kcal_per_gram": 0.40,
+    "default_serving": {
+      "unit": "count",
+      "amount": 1,
+      "grams": 45,
+      "label": "1 pepper (~45g, average)"
+    },
+    "aliases": ["chili pepper", "chilli pepper", "Chili pepper"]
+  },
+  {
+    "name": "Onion, raw",
+    "kcal_per_gram": 0.40,
+    "default_serving": {
+      "unit": "count",
+      "amount": 1,
+      "grams": 110,
+      "label": "1 medium onion (~110g)"
+    },
+    "aliases": ["onion", "red onion", "white onion", "yellow onion", "Onion"]
+  },
+  {
+    "name": "Shallot, raw",
+    "kcal_per_gram": 0.72,
+    "default_serving": {
+      "unit": "count",
+      "amount": 1,
+      "grams": 28,
+      "label": "1 medium shallot (~28g)"
+    },
+    "aliases": ["shallot", "shallots", "Shallot"]
+  },
+  {
+    "name": "Garlic, raw",
+    "kcal_per_gram": 1.49,
+    "default_serving": {
+      "unit": "clove",
+      "amount": 1,
+      "grams": 3,
+      "label": "1 clove (~3g)"
+    },
+    "aliases": ["garlic", "Garlic"]
+  },
+  {
+    "name": "Ginger, raw",
+    "kcal_per_gram": 0.80,
+    "default_serving": {
+      "unit": "tbsp",
+      "amount": 1,
+      "grams": 6,
+      "label": "1 tbsp chopped (~6g)"
+    },
+    "aliases": ["ginger", "Ginger"]
+  },
+  {
+    "name": "Potato, raw",
+    "kcal_per_gram": 0.77,
+    "default_serving": {
+      "unit": "count",
+      "amount": 1,
+      "grams": 213,
+      "label": "1 medium potato (~213g)"
+    },
+    "aliases": ["potato", "potatoes", "russet potato", "yukon gold potato", "red potato", "Potato"]
+  },
+  {
+    "name": "Sweet potato, raw",
+    "kcal_per_gram": 0.86,
+    "default_serving": {
+      "unit": "count",
+      "amount": 1,
+      "grams": 130,
+      "label": "1 medium sweet potato (~130g)"
+    },
+    "aliases": ["sweet potato", "sweet potatoes", "yam", "Sweet potato"]
+  },
+  {
+    "name": "Carrot, raw",
+    "kcal_per_gram": 0.41,
+    "default_serving": {
+      "unit": "count",
+      "amount": 1,
+      "grams": 61,
+      "label": "1 medium carrot (~61g)"
+    },
+    "aliases": ["carrot", "carrots", "baby carrot", "Carrot"]
+  },
+  {
+    "name": "Beet, raw",
+    "kcal_per_gram": 0.43,
+    "default_serving": {
+      "unit": "count",
+      "amount": 1,
+      "grams": 82,
+      "label": "1 medium beet (~82g)"
+    },
+    "aliases": ["beet", "beets", "Beet"]
+  },
+  {
+    "name": "Radish, raw",
+    "kcal_per_gram": 0.16,
+    "default_serving": {
+      "unit": "cup",
+      "amount": 1,
+      "grams": 116,
+      "label": "1 cup sliced (~116g)"
+    },
+    "aliases": ["radish", "radishes", "Radish"]
+  },
+  {
+    "name": "Daikon, raw",
+    "kcal_per_gram": 0.18,
+    "default_serving": {
+      "unit": "cup",
+      "amount": 1,
+      "grams": 116,
+      "label": "1 cup sliced (~116g)"
+    },
+    "aliases": ["daikon", "Daikon"]
+  },
+  {
+    "name": "Turnip, raw",
+    "kcal_per_gram": 0.28,
+    "default_serving": {
+      "unit": "count",
+      "amount": 1,
+      "grams": 122,
+      "label": "1 medium turnip (~122g)"
+    },
+    "aliases": ["turnip", "turnips", "Turnip"]
+  },
+  {
+    "name": "Parsnip, raw",
+    "kcal_per_gram": 0.75,
+    "default_serving": {
+      "unit": "cup",
+      "amount": 1,
+      "grams": 133,
+      "label": "1 cup sliced (~133g)"
+    },
+    "aliases": ["parsnip", "parsnips", "Parsnip"]
+  },
+  {
+    "name": "Rutabaga, raw",
+    "kcal_per_gram": 0.37,
+    "default_serving": {
+      "unit": "cup",
+      "amount": 1,
+      "grams": 140,
+      "label": "1 cup cubed (~140g)"
+    },
+    "aliases": ["rutabaga", "Rutabaga"]
+  },
+  {
+    "name": "Celery, raw",
+    "kcal_per_gram": 0.16,
+    "default_serving": {
+      "unit": "stalk",
+      "amount": 1,
+      "grams": 40,
+      "label": "1 medium stalk (~40g)"
+    },
+    "aliases": ["celery", "Celery"]
+  },
+  {
+    "name": "Fennel, raw",
+    "kcal_per_gram": 0.31,
+    "default_serving": {
+      "unit": "cup",
+      "amount": 1,
+      "grams": 87,
+      "label": "1 cup sliced (~87g)"
+    },
+    "aliases": ["fennel", "Fennel"]
+  },
+  {
+    "name": "Leek, raw",
+    "kcal_per_gram": 0.61,
+    "default_serving": {
+      "unit": "cup",
+      "amount": 1,
+      "grams": 89,
+      "label": "1 cup chopped (~89g)"
+    },
+    "aliases": ["leek", "leeks", "Leek"]
+  },
+  {
+    "name": "Scallion, raw",
+    "kcal_per_gram": 0.32,
+    "default_serving": {
+      "unit": "count",
+      "amount": 1,
+      "grams": 15,
+      "label": "1 medium scallion (~15g)"
+    },
+    "aliases": ["scallion", "green onion", "spring onion", "Scallion"]
+  },
+  {
+    "name": "Chive, raw",
+    "kcal_per_gram": 0.30,
+    "default_serving": {
+      "unit": "tbsp",
+      "amount": 1,
+      "grams": 3,
+      "label": "1 tbsp chopped (~3g)"
+    },
+    "aliases": ["chive", "chives", "Chive"]
+  },
+  {
+    "name": "Broccoli, raw",
+    "kcal_per_gram": 0.34,
+    "default_serving": {
+      "unit": "cup",
+      "amount": 1,
+      "grams": 91,
+      "label": "1 cup chopped (~91g)"
+    },
+    "aliases": ["broccoli", "broccolini", "Broccoli"]
+  },
+  {
+    "name": "Cauliflower, raw",
+    "kcal_per_gram": 0.25,
+    "default_serving": {
+      "unit": "cup",
+      "amount": 1,
+      "grams": 107,
+      "label": "1 cup chopped (~107g)"
+    },
+    "aliases": ["cauliflower", "Cauliflower"]
+  },
+  {
+    "name": "Cabbage, raw",
+    "kcal_per_gram": 0.25,
+    "default_serving": {
+      "unit": "cup",
+      "amount": 1,
+      "grams": 89,
+      "label": "1 cup chopped (~89g)"
+    },
+    "aliases": ["cabbage", "red cabbage", "napa cabbage", "Cabbage"]
+  },
+  {
+    "name": "Brussels sprouts, raw",
+    "kcal_per_gram": 0.43,
+    "default_serving": {
+      "unit": "cup",
+      "amount": 1,
+      "grams": 88,
+      "label": "1 cup (~88g)"
+    },
+    "aliases": ["brussels sprouts", "Brussels sprouts"]
+  },
+  {
+    "name": "Kale, raw",
+    "kcal_per_gram": 0.49,
+    "default_serving": {
+      "unit": "cup",
+      "amount": 1,
+      "grams": 67,
+      "label": "1 cup chopped (~67g)"
+    },
+    "aliases": ["kale", "Kale"]
+  },
+  {
+    "name": "Collard greens, raw",
+    "kcal_per_gram": 0.32,
+    "default_serving": {
+      "unit": "cup",
+      "amount": 1,
+      "grams": 36,
+      "label": "1 cup chopped (~36g)"
+    },
+    "aliases": ["collard greens", "Collard greens"]
+  },
+  {
+    "name": "Swiss chard, raw",
+    "kcal_per_gram": 0.19,
+    "default_serving": {
+      "unit": "cup",
+      "amount": 1,
+      "grams": 36,
+      "label": "1 cup chopped (~36g)"
+    },
+    "aliases": ["swiss chard", "Swiss chard"]
+  },
+  {
+    "name": "Spinach, raw",
+    "kcal_per_gram": 0.23,
+    "default_serving": {
+      "unit": "cup",
+      "amount": 1,
+      "grams": 30,
+      "label": "1 cup raw (~30g)"
+    },
+    "aliases": ["spinach", "Spinach"]
+  },
+  {
+    "name": "Arugula, raw",
+    "kcal_per_gram": 0.25,
+    "default_serving": {
+      "unit": "cup",
+      "amount": 1,
+      "grams": 20,
+      "label": "1 cup (~20g)"
+    },
+    "aliases": ["arugula", "rocket", "Arugula"]
+  },
+  {
+    "name": "Romaine lettuce, raw",
+    "kcal_per_gram": 0.17,
+    "default_serving": {
+      "unit": "cup",
+      "amount": 1,
+      "grams": 47,
+      "label": "1 cup shredded (~47g)"
+    },
+    "aliases": ["romaine lettuce", "Romaine lettuce"]
+  },
+  {
+    "name": "Iceberg lettuce, raw",
+    "kcal_per_gram": 0.14,
+    "default_serving": {
+      "unit": "cup",
+      "amount": 1,
+      "grams": 72,
+      "label": "1 cup shredded (~72g)"
+    },
+    "aliases": ["iceberg lettuce", "Iceberg lettuce"]
+  },
+  {
+    "name": "Butter lettuce, raw",
+    "kcal_per_gram": 0.13,
+    "default_serving": {
+      "unit": "cup",
+      "amount": 1,
+      "grams": 55,
+      "label": "1 cup shredded (~55g)"
+    },
+    "aliases": ["butter lettuce", "boston lettuce", "Butter lettuce"]
+  },
+  {
+    "name": "Endive, raw",
+    "kcal_per_gram": 0.17,
+    "default_serving": {
+      "unit": "cup",
+      "amount": 1,
+      "grams": 50,
+      "label": "1 cup chopped (~50g)"
+    },
+    "aliases": ["endive", "Endive"]
+  },
+  {
+    "name": "Escarole, raw",
+    "kcal_per_gram": 0.19,
+    "default_serving": {
+      "unit": "cup",
+      "amount": 1,
+      "grams": 50,
+      "label": "1 cup chopped (~50g)"
+    },
+    "aliases": ["escarole", "Escarole"]
+  },
+  {
+    "name": "Bok choy, raw",
+    "kcal_per_gram": 0.13,
+    "default_serving": {
+      "unit": "cup",
+      "amount": 1,
+      "grams": 70,
+      "label": "1 cup chopped (~70g)"
+    },
+    "aliases": ["bok choy", "pak choi", "Bok choy"]
+  },
+  {
+    "name": "Mustard greens, raw",
+    "kcal_per_gram": 0.27,
+    "default_serving": {
+      "unit": "cup",
+      "amount": 1,
+      "grams": 56,
+      "label": "1 cup chopped (~56g)"
+    },
+    "aliases": ["mustard greens", "Mustard greens"]
+  },
+  {
+    "name": "Watercress, raw",
+    "kcal_per_gram": 0.11,
+    "default_serving": {
+      "unit": "cup",
+      "amount": 1,
+      "grams": 34,
+      "label": "1 cup chopped (~34g)"
+    },
+    "aliases": ["watercress", "Watercress"]
+  }
+]
